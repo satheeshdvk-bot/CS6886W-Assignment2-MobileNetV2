@@ -1,0 +1,3 @@
+model,resident_increment_mb,inference_peak_increment_mb,temporary_inference_mb
+FP32,9.558016,69.326848,59.768832
+W8A8,3.059712,105.295872,102.23616

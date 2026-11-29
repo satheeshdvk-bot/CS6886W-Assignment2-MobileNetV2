@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-18-qat-optimized",
+    "test_accuracy": 91.25,
+    "test_loss": 0.306895308303833,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 1.5900000000000034,
+    "test_evaluation_time_seconds": 10.39973372500026
+}

@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-11-mixed-w-efficient-a8",
+    "test_accuracy": 91.71,
+    "test_loss": 0.3432913087844849,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 1.1300000000000097,
+    "test_evaluation_time_seconds": 12.12118591000035
+}

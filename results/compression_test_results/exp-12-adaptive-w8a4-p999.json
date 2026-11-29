@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-12-adaptive-w8a4-p999",
+    "test_accuracy": 76.27,
+    "test_loss": 0.8240390253067017,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 16.570000000000007,
+    "test_evaluation_time_seconds": 17.989016715000616
+}

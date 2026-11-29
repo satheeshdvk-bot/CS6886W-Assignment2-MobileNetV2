@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-09-mixed-w-top5-a8",
+    "test_accuracy": 91.05,
+    "test_loss": 0.364976834487915,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 1.7900000000000063,
+    "test_evaluation_time_seconds": 12.089923275998444
+}

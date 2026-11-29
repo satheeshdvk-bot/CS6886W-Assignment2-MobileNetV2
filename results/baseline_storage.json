@@ -1,0 +1,10 @@
+{
+    "architecture": "MobileNetV2",
+    "precision": "FP32",
+    "total_parameters": 2236682,
+    "parameter_bytes": 8946728,
+    "buffer_bytes": 136864,
+    "model_bytes": 9083592,
+    "model_size_mb": 9.083592,
+    "model_size_mib": 8.662788391113281
+}

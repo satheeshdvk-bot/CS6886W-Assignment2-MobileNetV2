@@ -1,0 +1,20 @@
+{
+    "architecture": "MobileNetV2",
+    "precision": "FP32",
+    "total_parameters": 2236682,
+    "parameter_bytes": 8946728,
+    "buffer_bytes": 136864,
+    "model_bytes": 9083592,
+    "model_size_mb": 9.083592,
+    "model_size_mib": 8.662788391113281,
+    "dataset": "CIFAR-10",
+    "weight_bits": 32,
+    "activation_bits": 32,
+    "training_epochs": 150,
+    "best_epoch": 150,
+    "best_validation_accuracy": 93.34,
+    "test_accuracy": 92.84,
+    "test_loss": 0.30851976256370545,
+    "test_samples": 10000,
+    "evaluation_time_seconds": 8.036968233000152
+}

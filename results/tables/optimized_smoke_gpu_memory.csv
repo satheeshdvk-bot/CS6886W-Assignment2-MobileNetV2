@@ -1,0 +1,4 @@
+configuration,profile_batch_size,gpu_model_resident_mb,gpu_input_mb,gpu_peak_inference_mb,gpu_temporary_inference_mb
+FP32 baseline,32.0,9.1648,0.393216,69.326848,59.768832
+Original W4A8,,1.568256,,104.197632,102.23616
+Optimized W4A8,32.0,1.595392,0.393216,61.763072,59.774464

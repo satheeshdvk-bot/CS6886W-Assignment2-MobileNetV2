@@ -1,0 +1,7 @@
+{
+    "profile_batch_size": 32,
+    "gpu_model_resident_mb": 9.1648,
+    "gpu_input_mb": 0.393216,
+    "gpu_peak_inference_mb": 69.326848,
+    "gpu_temporary_inference_mb": 59.768832
+}

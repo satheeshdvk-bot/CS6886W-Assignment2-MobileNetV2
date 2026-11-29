@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-14-adaptive-w4a4-p99",
+    "test_accuracy": 48.24,
+    "test_loss": 1.7872182334899902,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 44.6,
+    "test_evaluation_time_seconds": 18.464165777000744
+}

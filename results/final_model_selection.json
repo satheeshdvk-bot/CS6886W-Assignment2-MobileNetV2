@@ -1,0 +1,15 @@
+{
+    "selection_basis": "validation_only",
+    "selected_experiments": [
+        "exp-01-w8a8",
+        "exp-03-w4a8",
+        "exp-11-mixed-w-efficient-a8",
+        "exp-18-qat-optimized"
+    ],
+    "selection_categories": {
+        "high_accuracy": "exp-01-w8a8",
+        "high_compression": "exp-03-w4a8",
+        "balanced": "exp-11-mixed-w-efficient-a8",
+        "memory_efficient": "exp-18-qat-optimized"
+    }
+}

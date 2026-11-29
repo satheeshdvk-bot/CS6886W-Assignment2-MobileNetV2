@@ -1,0 +1,434 @@
+{
+    "experiment": "exp-11-mixed-w-efficient-a8",
+    "compression_method": "custom_symmetric_bitpacking",
+    "config": {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "per_channel_weights": true,
+        "calibration_batches": 32,
+        "keep_first_layer_high_precision": false,
+        "keep_last_layer_high_precision": false,
+        "sensitive_layer_bits": 8,
+        "weight_overrides": {
+            "features.1.conv.0.0": 8,
+            "features.2.conv.1.0": 8,
+            "features.1.conv.1": 8,
+            "features.2.conv.2": 8,
+            "features.4.conv.1.0": 8,
+            "features.2.conv.0.0": 8,
+            "features.0.0": 8,
+            "features.5.conv.1.0": 8,
+            "features.4.conv.2": 8,
+            "features.6.conv.2": 8
+        },
+        "activation_overrides": {}
+    },
+    "weight_bits": 4,
+    "activation_bits": 8,
+    "baseline_validation_accuracy": 93.34,
+    "validation_accuracy": 92.42,
+    "validation_loss": 0.33194074878692625,
+    "validation_accuracy_drop_pp": 0.9200000000000017,
+    "validation_samples": 5000,
+    "evaluation_time_seconds": 6.1230800800003635,
+    "baseline_model_bytes": 9083592,
+    "model_compression_ratio": 6.246543238487146,
+    "model_storage_reduction_pct": 83.99114579342621,
+    "compressed_layers": 53,
+    "parameter_bytes": 136448,
+    "buffer_bytes": 1316732,
+    "packed_weight_bytes": 1111352,
+    "fp32_weight_bytes": 0,
+    "weight_scale_bytes": 68264,
+    "activation_scale_bytes": 212,
+    "metadata_bytes_estimated": 999,
+    "total_tensor_bytes": 1453180,
+    "model_bytes": 1454179,
+    "model_size_mb": 1.454179,
+    "original_weight_bytes": 8810240,
+    "compressed_weight_bytes": 1179616,
+    "weight_compression_ratio": 7.468735588530505,
+    "original_activation_bytes": 32476160000,
+    "packed_activation_bytes": 8119040000,
+    "peak_original_layer_activation_bytes": 75497472,
+    "peak_packed_layer_activation_bytes": 18874368,
+    "activation_compression_ratio": 3.999999895554157,
+    "profile_batch_size": 32,
+    "gpu_model_resident_mb": 1.577472,
+    "gpu_input_mb": 0.393216,
+    "gpu_peak_inference_mb": 105.124352,
+    "gpu_temporary_inference_mb": 103.153664,
+    "layer_details": [
+        {
+            "layer": "features.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 864
+        },
+        {
+            "layer": "features.1.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 288
+        },
+        {
+            "layer": "features.1.conv.1",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 512
+        },
+        {
+            "layer": "features.2.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 1536
+        },
+        {
+            "layer": "features.2.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 864
+        },
+        {
+            "layer": "features.2.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 2304
+        },
+        {
+            "layer": "features.3.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.3.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 1296
+        },
+        {
+            "layer": "features.3.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.4.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.4.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 1296
+        },
+        {
+            "layer": "features.4.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 4608
+        },
+        {
+            "layer": "features.5.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 6144
+        },
+        {
+            "layer": "features.5.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 1728
+        },
+        {
+            "layer": "features.5.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 6144
+        },
+        {
+            "layer": "features.6.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 6144
+        },
+        {
+            "layer": "features.6.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 1728
+        },
+        {
+            "layer": "features.6.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 8,
+            "activation_bits": 8,
+            "weight_elements": 6144
+        },
+        {
+            "layer": "features.7.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 6144
+        },
+        {
+            "layer": "features.7.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 1728
+        },
+        {
+            "layer": "features.7.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 12288
+        },
+        {
+            "layer": "features.8.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.8.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.8.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.9.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.9.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.9.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.10.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.10.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.10.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.11.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 24576
+        },
+        {
+            "layer": "features.11.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 3456
+        },
+        {
+            "layer": "features.11.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 36864
+        },
+        {
+            "layer": "features.12.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 55296
+        },
+        {
+            "layer": "features.12.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 5184
+        },
+        {
+            "layer": "features.12.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 55296
+        },
+        {
+            "layer": "features.13.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 55296
+        },
+        {
+            "layer": "features.13.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 5184
+        },
+        {
+            "layer": "features.13.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 55296
+        },
+        {
+            "layer": "features.14.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 55296
+        },
+        {
+            "layer": "features.14.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 5184
+        },
+        {
+            "layer": "features.14.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 92160
+        },
+        {
+            "layer": "features.15.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 153600
+        },
+        {
+            "layer": "features.15.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 8640
+        },
+        {
+            "layer": "features.15.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 153600
+        },
+        {
+            "layer": "features.16.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 153600
+        },
+        {
+            "layer": "features.16.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 8640
+        },
+        {
+            "layer": "features.16.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 153600
+        },
+        {
+            "layer": "features.17.conv.0.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 153600
+        },
+        {
+            "layer": "features.17.conv.1.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 8640
+        },
+        {
+            "layer": "features.17.conv.2",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 307200
+        },
+        {
+            "layer": "features.18.0",
+            "layer_type": "Conv2d",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 409600
+        },
+        {
+            "layer": "classifier.1",
+            "layer_type": "Linear",
+            "weight_bits": 4,
+            "activation_bits": 8,
+            "weight_elements": 12800
+        }
+    ]
+}

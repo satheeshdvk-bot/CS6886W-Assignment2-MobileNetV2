@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-17-adaptive-mixed-w-a-mixed20",
+    "test_accuracy": 87.83,
+    "test_loss": 0.4397716793060303,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 5.010000000000005,
+    "test_evaluation_time_seconds": 10.45526931600034
+}

@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-15-adaptive-mixed-w-a8",
+    "test_accuracy": 87.87,
+    "test_loss": 0.4410017568588257,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 4.969999999999999,
+    "test_evaluation_time_seconds": 9.436845146999985
+}

@@ -1,0 +1,75 @@
+{
+  "baseline_test_accuracy": 92.84,
+  "experiments": 18,
+  "wandb_sync": {
+    "updated_runs": 18,
+    "unresolved_runs": [],
+    "expected_runs": 18
+  },
+  "selected_models": [
+    {
+      "experiment": "exp-01-w8a8",
+      "test_accuracy": 92.58,
+      "accuracy_drop_pp": 0.2600000000000051,
+      "model_size_mb": 2.545387,
+      "model_compression_ratio": 3.5686486966422,
+      "weight_compression_ratio": 3.879754661743931,
+      "activation_compression_ratio": 3.999999895554157,
+      "gpu_peak_inference_mb": 105.295872
+    },
+    {
+      "experiment": "exp-03-w4a8",
+      "test_accuracy": 90.28,
+      "accuracy_drop_pp": 2.5600000000000023,
+      "model_size_mb": 1.444107,
+      "model_compression_ratio": 6.290110081870664,
+      "weight_compression_ratio": 7.533055618258056,
+      "activation_compression_ratio": 3.999999895554157,
+      "gpu_peak_inference_mb": 104.197632
+    },
+    {
+      "experiment": "exp-11-mixed-w-efficient-a8",
+      "test_accuracy": 91.71,
+      "accuracy_drop_pp": 1.1300000000000097,
+      "model_size_mb": 1.454179,
+      "model_compression_ratio": 6.246543238487146,
+      "weight_compression_ratio": 7.468735588530505,
+      "activation_compression_ratio": 3.999999895554157,
+      "gpu_peak_inference_mb": 105.124352
+    },
+    {
+      "experiment": "exp-18-qat-optimized",
+      "test_accuracy": 91.25,
+      "accuracy_drop_pp": 1.5900000000000034,
+      "model_size_mb": 1.454391,
+      "model_compression_ratio": 6.2456327081231935,
+      "weight_compression_ratio": 7.468735588530505,
+      "activation_compression_ratio": 4.334500480771626,
+      "gpu_peak_inference_mb": 61.772288
+    }
+  ],
+  "maxima": {
+    "model_compression_ratio": {
+      "experiment": "exp-06-w2a8",
+      "model_compression_ratio": 10.166678791718104,
+      "test_accuracy": 13.96
+    },
+    "weight_compression_ratio": {
+      "experiment": "exp-06-w2a8",
+      "weight_compression_ratio": 14.235228726910798,
+      "test_accuracy": 13.96
+    },
+    "activation_compression_ratio": {
+      "experiment": "exp-05-w4a2",
+      "activation_compression_ratio": 15.999998328866642,
+      "test_accuracy": 10.0
+    }
+  },
+  "pareto_experiments": [
+    "exp-01-w8a8",
+    "exp-11-mixed-w-efficient-a8",
+    "exp-09-mixed-w-top5-a8",
+    "exp-03-w4a8",
+    "exp-06-w2a8"
+  ]
+}

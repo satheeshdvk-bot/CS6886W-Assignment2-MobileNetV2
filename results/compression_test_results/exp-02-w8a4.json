@@ -1,0 +1,8 @@
+{
+    "experiment": "exp-02-w8a4",
+    "test_accuracy": 10.84,
+    "test_loss": 3.30379847946167,
+    "test_samples": 10000,
+    "accuracy_drop_pp": 82.0,
+    "test_evaluation_time_seconds": 12.787750777002657
+}
