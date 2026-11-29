@@ -1,0 +1,7 @@
+{
+  "python": "CPython 3.13.16",
+  "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cudaVersion": "13.0",
+  "gpu": "Tesla T4",
+  "gpu_count": 2
+}
