@@ -26,13 +26,9 @@ python -m pip install -r requirements.txt --extra-index-url https://download.pyt
 
 Run commands from the repository root. CIFAR-10 downloads automatically. For W&B online logging, authenticate with `wandb login` or set `WANDB_API_KEY` securely in the environment; never commit credentials.
 
-### Baseline
+### Baseline checkpoint and evaluation
 
-```bash
-python -m src.train --epochs 150 --run-name baseline --wandb-mode disabled
-```
-
-Alternatively, recover the original trained `best.pt` from the W&B artifact `cs25m534-iitm/CS6886W-Assignment2/baseline-checkpoint:v30` or the separate baseline backup, and place it at `checkpoints/baseline/best.pt`. The original checkpoint is not included in this repository. W&B artifact access may require permission. Retraining may produce slightly different metrics.
+The trained FP32 baseline is included at `checkpoints/baseline/best.pt`. Use the supplied checkpoint to reproduce the recorded compression experiments without repeating baseline training. No W&B artifact access is needed for local evaluation.
 
 ```bash
 python reproduce.py --experiment baseline
@@ -42,6 +38,14 @@ python phase9_analysis.py --project-dir .
 ```
 
 The reproduction driver evaluates the frozen configurations with the saved calibration statistics and original baseline checkpoint. EXP-18 uses the included fine-tuned master weights. `--profile` requires CUDA; omit it for CPU evaluation. The driver prints fresh results without overwriting the recorded experiment tables. The analysis command regenerates tables and figures from the original recorded results without GPU computation.
+
+### Optional baseline retraining
+
+Only run the following command if a fresh baseline is required. It may replace the supplied baseline checkpoint, so back up `checkpoints/baseline/best.pt` first. Retraining may produce slightly different metrics.
+
+```bash
+python -m src.train --epochs 150 --run-name baseline --wandb-mode disabled
+```
 
 ### Experimental procedure
 
@@ -64,6 +68,7 @@ Weight ratio = original targeted weight bytes / (packed weight bytes + weight sc
 - `results/compression_experiments/`: exact configurations and validation metrics.
 - `results/compression_test_results/`: independent test metrics.
 - `results/tables/`, `results/figures/`, `results/phase9/`: results and report graphics.
+- `checkpoints/baseline/best.pt`: original trained FP32 baseline checkpoint.
 - `checkpoints/compressed/`: four selected physically packed model state dictionaries.
 - `checkpoints/qat_stable/`: fine-tuned master and best QAT checkpoints.
 
